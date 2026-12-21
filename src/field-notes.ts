@@ -7,7 +7,8 @@ export type Sighting = {
 // Page numbers start at one. Both arguments are positive integers.
 export function page(rows: Sighting[], number: number, size: number) {
   const start = (number - 1) * size;
-  return rows.slice(start, start + size);
+  const last = start + size - 1;
+  return rows.slice(start, last);
 }
 
 // Each line is published verbatim on a public noticeboard.
