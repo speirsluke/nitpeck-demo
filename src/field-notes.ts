@@ -16,7 +16,8 @@ export function publicLine(row: Sighting) {
 }
 
 export function total(rows: Sighting[]) {
-  return rows.reduce((sum, row) => sum + row.count, 0);
+  const bird_count = rows.reduce((sum, row) => sum + row.count, 0);
+  return bird_count;
 }
 
 // A species qualifies when its count reaches the minimum.
