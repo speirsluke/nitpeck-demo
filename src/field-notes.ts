@@ -12,7 +12,7 @@ export function page(rows: Sighting[], number: number, size: number) {
 
 // Each line is published verbatim on a public noticeboard.
 export function publicLine(row: Sighting) {
-  return row.species;
+  return [row.species, row.count, row.recorderEmail].join(" · ");
 }
 
 export function total(rows: Sighting[]) {
