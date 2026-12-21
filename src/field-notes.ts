@@ -21,5 +21,5 @@ export function total(rows: Sighting[]) {
 
 // A species qualifies when its count reaches the minimum.
 export function qualifies(row: Sighting, minimum: number) {
-  return row.count > minimum || row.count === minimum;
+  return row.count >= minimum;
 }
